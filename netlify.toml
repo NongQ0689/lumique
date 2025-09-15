@@ -1,0 +1,14 @@
+[build]
+  publish = "."
+
+[dev]
+  framework = "#static"
+
+[[plugins]]
+  package = "@netlify/plugin-lighthouse"
+
+# Enable form submissions
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
